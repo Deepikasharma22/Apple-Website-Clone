@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}html,body{
+    width:100%;
+    height:100%;
+}
+
+#main{
+    width:100%;
+    height:100%;
+    background-color: rgb(124, 181, 235);
+}
+
+#main #content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    height:10%;
+    background-color:rgb(219, 214, 214);
+}
+
+#content #nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:70px;
+    width:60%;
+    height:120px;
+    /* background-color: aquamarine; */
+}
+#nav a{
+    font-size:20px;
+    font-weight:500;
+    color:black;
+    text-decoration: none;
+}
+#nav h1{
+    font-size: 15px;
+    font-weight: 500;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+#main #profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    height: 90%;
+    background-color: rgb(232, 150, 150);
+    background-size: cover;
+    background-position: center;
+    background-image:url(https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/store-card-50-diwali-macbook-pro-proled-202610?wid=960&hei=1000&fmt=webp&qlt=90&.v=OFNkSGoxY3NpM0N3bnkyV2ptalgvWG16SVlHUmQ0M2xZbTlac1FDbkdxWHZsTzMzNUxyelB6ZnVaWXNucHhWTkNJWGJVR3BNa0NheTNxZUJ3blJNRkJWb1BiTjRORlc1Y1lKU3JWempySks1ZmFlSldWRmdjekUzUDQyVUxjMEtmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1);
+}
+
